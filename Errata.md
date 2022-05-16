@@ -1,0 +1,11 @@
+# 『ゼロから作る Deep Learning ❹』の正誤表
+
+下記の誤りがありました。お詫びして訂正いたします。
+
+本ページに掲載されていない誤植など間違いを見つけた方は、[japan＠oreilly.co.jp](<mailto:japan＠oreilly.co.jp>)までお知らせください。
+
+### 第1刷
+
+|頁               |誤  |正  |
+|:--              |:-- |:-- |
+|2章 P.59 図2-17  |<img src=https://user-images.githubusercontent.com/8306554/168542754-4e0df1e3-cc0a-4323-8a2d-8d48476ad1c5.png height="200"> |<img src=https://user-images.githubusercontent.com/8306554/168543098-77e1a0fe-e8fa-4fdc-9ba1-d7f09b8e505f.png height="200"> |
